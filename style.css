@@ -412,7 +412,7 @@ header .navbar {
      color: var(--white-color);
 }
 
-/*respnsive media quary code for max width 1024px
+/*respnsive media quary code for max width 1024px*/
 @media screen and (max-width:1024px){
     .menu-section .menu-list {
         gap: 60px;
@@ -420,10 +420,10 @@ header .navbar {
     .menu-section .menu-list .menu-item {
         width: calc(100% / 3 - 60px);
     }
-}*/
+}
 
 
-/*respnsive media quary code for max width 900px
+/*respnsive media quary code for max width 900px*/
 @media screen and (max-width:900px){
     :root{
          --font-size-m:1rem;
@@ -522,8 +522,8 @@ header .navbar {
         align-items: center;
         flex-direction: column-reverse;
     }
-}*/
-/*respnsive media quary code for max width 640px
+}
+/*respnsive media quary code for max width 640px*/
 @media screen and (max-width:640px){
     .menu-section .menu-list {
         gap: 60px;
@@ -544,4 +544,4 @@ header .navbar {
     }
 
 }
-*/
+
